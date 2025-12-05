@@ -1,0 +1,11 @@
+hospitalname~country~locationcity/state]
+mayoclinic-rochester~unitedststes~rochester'minnesota
+clevelandclinic~unitedststes~cleveland'ohio
+torontogeneral-universityhealthnetwork~canada~toronto'ontario
+thejohnshopkinshospital~unitedststes~baltimore'maryland
+karolinskauniversitetssjukhuset~sweden~solna'stockholm
+bumrungradinternationalhospital~thailand~bangkok
+asanmedicalcenter~southkorea~seoul
+allindiainstituteofmedicalsciences-delhi[aiims]
+stthomas'hospital~unitedkingdom~london
+hospitalisraelitaalberteinstein~brazil~saopaulo
