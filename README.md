@@ -1,0 +1,2 @@
+# salomi-hospitals-new
+internationalhospitals
